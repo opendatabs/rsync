@@ -1,4 +1,4 @@
-FROM python:3.13-bullseye
+FROM python:3.15-bookworm
 WORKDIR /code
 # Install rsync and openssh-client
 RUN apt-get update && apt-get install -y --no-install-recommends rsync openssh-client && \
